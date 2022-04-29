@@ -17,6 +17,10 @@ Here's a random collection of unordered thoughts about rendering and Vulkan. The
 - Remember that a "view" is just an inverse transform of the camera's positions - if the "camera" moves to the left, we want the object to move to the right.
 - Aside: but why does this not follow for z position?
 - Seems like with the "negative Z" technique the entire scene is flipped!
+- Fixed now - looks like there were a couple of bugs
+  - When I corrected the projection matrix to flip the y scaling, I was using `.m11` - but this syntax is 1 indexed, so I was modifying the x scaling
+  - Updated camera control correctly - all is now well
+  - Remember with rotation that the camera's Z is facing away from the screen, so rotating on the Y axis clockwise will rotate the screen counterclockwise.
 
 ### Images
 - Remember the image creation dance
