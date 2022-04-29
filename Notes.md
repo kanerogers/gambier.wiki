@@ -18,5 +18,12 @@ Here's a random collection of unordered thoughts about rendering and Vulkan. The
 - Aside: but why does this not follow for z position?
 - Seems like with the "negative Z" technique the entire scene is flipped!
 
+### Images
+- Remember the image creation dance
+  - Create image
+  - Allocate memory
+  - Bind memory
+  - Create image view
+
 ## TODO
 - Reach out to someone at Qualcomm - maybe there's something useful to be gained
