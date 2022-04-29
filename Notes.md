@@ -15,7 +15,8 @@ Here's a random collection of unordered thoughts about rendering and Vulkan. The
 
 ### Cameras
 - Remember that a "view" is just an inverse transform of the camera's positions - if the "camera" moves to the left, we want the object to move to the right.
-- Aside: but why does this not follow for z position? 
+- Aside: but why does this not follow for z position?
+- Seems like with the "negative Z" technique the entire scene is flipped!
 
 ## TODO
 - Reach out to someone at Qualcomm - maybe there's something useful to be gained
