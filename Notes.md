@@ -29,5 +29,9 @@ Here's a random collection of unordered thoughts about rendering and Vulkan. The
   - Bind memory
   - Create image view
 
+### Textures
+- Hotham _doesn't_ use any compression on images by default at the moment - this is a bit of a problem.
+- We should investigate different approaches; particularly BASIS_U compression, ATSC on Android, etc.
+
 ## TODO
 - Reach out to someone at Qualcomm - maybe there's something useful to be gained
